@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 420" role="img" aria-label="TDA: Technology, Development, Automation"><defs>
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="420" viewBox="0 0 1280 420" role="img" aria-label="TDA: Technology, Development, Automation"><defs>
 <linearGradient id="s" gradientUnits="userSpaceOnUse" x1="0" y1="303" x2="0" y2="592"><stop offset="0" stop-color="#ffffff"/><stop offset=".45" stop-color="#c3c6ca"/><stop offset="1" stop-color="#7f8388"/></linearGradient>
 <linearGradient id="r" gradientUnits="userSpaceOnUse" x1="0" y1="297" x2="0" y2="600"><stop offset="0" stop-color="#ff3b36"/><stop offset=".45" stop-color="#ee1414"/><stop offset="1" stop-color="#a00b10"/></linearGradient>
 <radialGradient id="g"><stop offset="0" stop-color="#c0101a" stop-opacity=".38"/><stop offset="1" stop-color="#c0101a" stop-opacity="0"/></radialGradient>
