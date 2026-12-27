@@ -8,7 +8,7 @@
 
 <picture>
   <source media="(max-width: 700px)" srcset="what-i-do-phone.svg">
-  <img src="what-i-do.svg" alt="Coding, tech repair, automation, reviews and games">
+  <img src="what-i-do.svg" alt="Coding, technology, automation, reviews and games">
 </picture>
 
 ## Featured project: TDA Accounting
