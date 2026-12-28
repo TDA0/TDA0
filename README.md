@@ -17,6 +17,12 @@
 
 A spending and income tracker for people who use both US dollars and Lebanese pounds. It works in English, Arabic and French, on phone, tablet and computer.
 
+- **Money:** accounts, budgets, bills, recurring payments and statistics in both currencies
+- **Every day:** live dollar, gold and fuel prices, and a calendar for work, gym and days off
+- **Your data:** A4 reports, PDF, Excel, CSV and a full backup
+
+**New in December 2026:** every page has a new design.
+
 **[Open the app](https://tda0.github.io/TDA-ACCOUNTING/)** · [Watch the video](https://tda0.github.io/TDA-ACCOUNTING/video/TDA-Accounting-video.mp4) · [Read the presentation](https://github.com/TDA0/TDA-ACCOUNTING/blob/main/docs/TDA-Accounting-presentation.pdf) · [See the code](https://github.com/TDA0/TDA-ACCOUNTING)
 
 ## Tools I use
